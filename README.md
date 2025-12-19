@@ -1,1 +1,1 @@
-# Embeded-mage-Processing-HW3
+# Embeded-image-Processing-HW3
